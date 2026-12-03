@@ -6,7 +6,7 @@ A minimalist, responsive personal CV website with an integrated Gemini-powered A
 
 - **Backend:** Python 3, FastAPI, Uvicorn, `httpx`
 - **Frontend:** Semantic HTML5, CSS3, Vanilla JavaScript (served directly by FastAPI)
-- **AI:** Google Gemini REST API (`gemini-2.5-flash`) grounded strictly on verified CV data
+- **AI:** Google Gemini REST API (`gemini-3.5-flash-lite`) grounded strictly on verified CV data
 - **Deployment:** Render Free Web Service (`render.yaml`)
 
 ## Endpoints
