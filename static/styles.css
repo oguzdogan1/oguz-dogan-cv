@@ -206,6 +206,11 @@ body {
   margin-top: 0.45rem;
 }
 
+.entry-summary {
+  margin: 0.75rem 0 0;
+  color: var(--ink);
+}
+
 .skills-grid {
   display: flex;
   flex-direction: column;

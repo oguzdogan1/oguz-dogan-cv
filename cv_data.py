@@ -35,6 +35,18 @@ CV_PROFILE = {
             ],
         }
     ],
+    "projects": [
+        {
+            "title": "AI-Powered Personal CV Website",
+            "date": "December 2026",
+            "description": (
+                "Developed and deployed a personal CV website featuring an AI-powered "
+                "chatbot that provides interactive information about my education, "
+                "professional experience, and skills. The project focused on AI "
+                "integration, web development, and cloud deployment using Render."
+            ),
+        }
+    ],
     "skills": [
         {"name": "Microsoft Excel & Office", "level": "Intermediate"},
         {"name": "SQL", "level": "Intermediate"},
@@ -65,6 +77,8 @@ Verified CV Data:
   - Researched companies, reviewing business activities, ownership structures and subsidiaries.
   - Analyzed balance sheets and other financial statements to assess company performance.
   - Monitored stock price movements and interpreted market charts using the Matriks platform.
+- Projects:
+  - AI-Powered Personal CV Website (December 2026): Developed and deployed a personal CV website featuring an AI-powered chatbot that provides interactive information about Oğuz's education, professional experience, and skills. Focused on AI integration, web development, and cloud deployment using Render.
 - Areas of Expertise (Skills):
   - Microsoft Excel & Office (Intermediate)
   - SQL (Intermediate)
