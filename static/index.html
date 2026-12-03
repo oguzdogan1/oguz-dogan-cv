@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oğuz Doğan — Curriculum Vitae</title>
+  <meta
+    name="description"
+    content="Personal CV of Oğuz Doğan, Management Information Systems undergraduate at Boğaziçi University."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Oğuz Doğan</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <button type="button" class="nav-chat-btn" id="jump-to-chat">Ask AI</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="page-grid">
+    <article class="cv-column">
+      <section class="hero">
+        <p class="eyebrow">Istanbul · Curriculum Vitae</p>
+        <h1>Oğuz Doğan</h1>
+        <p class="subtitle">
+          Management Information Systems Undergraduate at Bogazici University
+        </p>
+      </section>
+
+      <section id="about" class="cv-section">
+        <div class="section-label">About Me</div>
+        <div class="section-body">
+          <p class="lead-copy">
+            Management Information Systems student at Bogazici University with a growing
+            interest in software development, databases, and business-oriented technology
+            solutions. I have basic experience with programming, web development
+            fundamentals, and SQL-based database concepts. I am motivated to improve my
+            technical skills while combining them with analytical thinking and
+            problem-solving. Currently seeking opportunities where I can learn,
+            contribute, and gain practical experience in business-related roles.
+          </p>
+        </div>
+      </section>
+
+      <section id="experience" class="cv-section">
+        <div class="section-label">Experience</div>
+        <div class="section-body">
+          <div class="entry">
+            <div class="entry-header">
+              <div>
+                <h2>Investment Intern</h2>
+                <p class="entry-org">Tacirler Yatırım Menkul Değerler A.Ş. · Istanbul</p>
+              </div>
+              <span class="entry-date">Aug 2026 – Sept 2026</span>
+            </div>
+            <ul class="entry-list">
+              <li>
+                Researched companies, reviewing business activities, ownership structures
+                and subsidiaries.
+              </li>
+              <li>
+                Analyzed balance sheets and other financial statements to assess company
+                performance.
+              </li>
+              <li>
+                Monitored stock price movements and interpreted market charts using the
+                Matriks platform.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="cv-section">
+        <div class="section-label">Education</div>
+        <div class="section-body">
+          <div class="entry">
+            <div class="entry-header">
+              <div>
+                <h2>Bogazici University</h2>
+                <p class="entry-org">Undergraduate · Management Information Systems · Istanbul</p>
+              </div>
+              <span class="entry-date">Sept 2024 – Present</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="cv-section">
+        <div class="section-label">Skills &amp; Languages</div>
+        <div class="section-body">
+          <div class="skills-grid">
+            <div class="skill-row">
+              <span class="skill-name">Microsoft Excel &amp; Office</span>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">SQL</span>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">HTML / CSS</span>
+              <span class="skill-level">Intermediate</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-name">Python</span>
+              <span class="skill-level">Basics</span>
+            </div>
+            <div class="skill-row skill-row-lang">
+              <span class="skill-name">English</span>
+              <span class="skill-level">B2 / C1</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="cv-footer">
+        <p>Oğuz Doğan · Verified CV Profile · Personal contact details kept private.</p>
+      </footer>
+    </article>
+
+    <aside class="chat-column" id="assistant" aria-label="AI CV Assistant">
+      <div class="chat-card">
+        <div class="chat-header">
+          <div>
+            <p class="chat-kicker">Interactive Assistant</p>
+            <h2 class="chat-title">Ask about my CV</h2>
+          </div>
+          <span class="status-pill" id="chat-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            Gemini AI
+          </span>
+        </div>
+
+        <div class="chat-messages" id="chat-messages" aria-live="polite">
+          <div class="message message-assistant">
+            <p>
+              Hello — I can answer questions about Oğuz Doğan’s education, internship
+              experience, technical skills, and background based directly on his CV.
+            </p>
+          </div>
+        </div>
+
+        <div class="prompt-chips" id="prompt-chips">
+          <button type="button" class="chip" data-prompt="What did Oğuz do during his internship?">
+            Internship experience
+          </button>
+          <button type="button" class="chip" data-prompt="What technical skills does Oğuz have?">
+            Technical skills
+          </button>
+          <button type="button" class="chip" data-prompt="Tell me about his education and career focus.">
+            Education &amp; focus
+          </button>
+        </div>
+
+        <form class="chat-form" id="chat-form">
+          <label for="chat-input" class="sr-only">Ask a question about Oğuz Doğan's CV</label>
+          <input
+            id="chat-input"
+            type="text"
+            maxlength="800"
+            autocomplete="off"
+            placeholder="Ask a question about the CV..."
+            required
+          />
+          <button type="submit" id="chat-submit">Send</button>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
