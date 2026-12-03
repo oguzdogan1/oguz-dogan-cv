@@ -211,6 +211,16 @@ body {
   color: var(--ink);
 }
 
+.cv-links {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+}
+
+.cv-links a {
+  color: var(--ink);
+  text-underline-offset: 0.2em;
+}
+
 .skills-grid {
   display: flex;
   flex-direction: column;

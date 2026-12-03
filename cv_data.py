@@ -4,6 +4,7 @@ CV_PROFILE = {
     "name": "Oğuz Doğan",
     "headline": "Management Information Systems Undergraduate · Boğaziçi University",
     "location": "Istanbul",
+    "links": [{"label": "GitHub profile", "url": "https://github.com/oguzdogan1"}],
     "about": (
         "Management Information Systems student at Bogazici University with a growing "
         "interest in software development, databases, and business-oriented technology "
@@ -39,6 +40,7 @@ CV_PROFILE = {
         {
             "title": "AI-Powered Personal CV Website",
             "date": "December 2026",
+            "url": "https://github.com/oguzdogan1/oguz-dogan-cv",
             "description": (
                 "Developed and deployed a personal CV website featuring an AI-powered "
                 "chatbot that provides interactive information about my education, "
@@ -71,6 +73,7 @@ Strict rules:
 Verified CV Data:
 - Name: Oğuz Doğan
 - Location: Istanbul
+- GitHub profile: https://github.com/oguzdogan1
 - Profile: Management Information Systems student at Bogazici University with a growing interest in software development, databases, and business-oriented technology solutions. Basic experience with programming, web development fundamentals, and SQL-based database concepts. Motivated to improve technical skills while combining them with analytical thinking and problem-solving. Currently seeking opportunities to learn, contribute, and gain practical experience in business-related roles.
 - Education: Bogazici University, Istanbul — Undergraduate in Management Information Systems (Sept 2024 to Present).
 - Work Experience: Tacirler Yatırım Menkul Değerler A.Ş., Istanbul — Investment Intern (Aug 2026 to Sept 2026).
@@ -78,6 +81,7 @@ Verified CV Data:
   - Analyzed balance sheets and other financial statements to assess company performance.
   - Monitored stock price movements and interpreted market charts using the Matriks platform.
 - Projects:
+  - AI-Powered Personal CV Website source code: https://github.com/oguzdogan1/oguz-dogan-cv
   - AI-Powered Personal CV Website (December 2026): Developed and deployed a personal CV website featuring an AI-powered chatbot that provides interactive information about Oğuz's education, professional experience, and skills. Focused on AI integration, web development, and cloud deployment using Render.
 - Areas of Expertise (Skills):
   - Microsoft Excel & Office (Intermediate)
