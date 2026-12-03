@@ -212,12 +212,16 @@ body {
 }
 
 .cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
   margin: 0.75rem 0 0;
   font-size: 0.875rem;
 }
 
 .cv-links a {
   color: var(--ink);
+  overflow-wrap: anywhere;
   text-underline-offset: 0.2em;
 }
 
