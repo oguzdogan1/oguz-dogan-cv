@@ -29,7 +29,7 @@ CV_PROFILE = {
     "experience": [
         {
             "company": "Tacirler Yatırım Menkul Değerler A.Ş.",
-            "location": "Istanbul",
+            "location": "Mersin",
             "role": "Investment Intern",
             "period": "Aug 2026 – Sept 2026",
             "highlights": [
@@ -79,7 +79,7 @@ Verified CV Data:
 - University email: oguz.dogan1@std.bogazici.edu.tr
 - Profile: Management Information Systems student at Bogazici University with a growing interest in software development, databases, and business-oriented technology solutions. Basic experience with programming, web development fundamentals, and SQL-based database concepts. Motivated to improve technical skills while combining them with analytical thinking and problem-solving. Currently seeking opportunities to learn, contribute, and gain practical experience in business-related roles.
 - Education: Bogazici University, Istanbul — Undergraduate in Management Information Systems (Sept 2024 to Present).
-- Work Experience: Tacirler Yatırım Menkul Değerler A.Ş., Istanbul — Investment Intern (Aug 2026 to Sept 2026).
+- Work Experience: Tacirler Yatırım Menkul Değerler A.Ş., Mersin — Investment Intern (Aug 2026 to Sept 2026).
   - Researched companies, reviewing business activities, ownership structures and subsidiaries.
   - Analyzed balance sheets and other financial statements to assess company performance.
   - Monitored stock price movements and interpreted market charts using the Matriks platform.
